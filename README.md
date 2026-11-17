@@ -4,14 +4,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jan-noga-197b94281">💼 LinkedIn</a> •
-  <a href="mailto:jannoga@jnxautomation.pl">✉️ Napisz do mnie</a>
+  <a href="mailto:jannoga@jnxautomation.pl">✉️ Napisz do mnie</a> •
+  <a href="https://jnxautomation.pl">🌐 jnxautomation.pl</a>
 </p>
 
 ---
 
 ## 💼 O mnie
 
-Każdego dnia firmy tracą czas i pieniądze na zadania, które z powodzeniem mógłby wykonać prosty skrypt. Jako Freelance AI Engineer i Automation Developer pomagam przedsiębiorcom wyjść z operacyjnego chaosu. Nie sprzedaję "linijek kodu" – wdrażam systemy, które pracują za Ciebie, tną koszty operacyjne i uwalniają zasoby Twojego zespołu.
+Każdego dnia firmy tracą czas i pieniądze na zadania, które z powodzeniem mógłby wykonać prosty skrypt. Jako Freelance AI Engineer i Automation Developer pomagam przedsiębiorcom wyjść z operacyjnego chaosu. Nie sprzedaję "linijek kodu", wdrażam systemy, które pracują za Ciebie, tną koszty operacyjne i uwalniają zasoby Twojego zespołu.
 
 ## 🛠 W czym mogę Ci pomóc?
 
@@ -21,16 +22,27 @@ Każdego dnia firmy tracą czas i pieniądze na zadania, które z powodzeniem m�
 
 ## 🚀 Zobacz moje projekty (Proof of Work)
 
-*Wkrótce pojawią się tutaj linki do moich projektów :)
+**Chatbot na bazie własnej wiedzy** ([kod](https://github.com/DOLLARPL/chatbot-knowledge-base), [demo](https://chat.jnxautomation.pl/demo))
+Widget, który odpowiada wyłącznie z dokumentów firmy. Wklejenie jednej linijki na stronę, panel administracyjny, zbieranie pytań bez odpowiedzi i koszt odpowiedzi pod kontrolą. FastAPI, Python, wyszukiwanie po wiedzy, brak odpowiedzi spoza źródeł.
+
+**Agent telefoniczny na recepcję** ([kod](https://github.com/DOLLARPL/voice-agent-reception))
+Odbiera telefon po polsku, sprawdza wolne terminy, umawia wizytę w Google Calendar i przekazuje temat rozmowy dalej. Twilio, Pipecat, Deepgram, ElevenLabs.
+
+**Snajper ofert: pipeline leadów** ([kod](https://github.com/DOLLARPL/freelance-lead-pipeline))
+9 źródeł zapytań, deduplikacja, ocena leada deterministycznym scoringiem przed modelem, drafty w głosie właściciela i panel do przeglądu. FastAPI, Jinja, stan atomowy.
+
+**Checker polskiego stylu** ([kod](https://github.com/DOLLARPL/humanizer-pl))
+Reguły per rejestr (mail do klienta, wiadomość do znajomych, post na LinkedIn), bez modelu w środku, więc ten sam tekst dostaje zawsze ten sam wynik. Zero zależności, sam Python.
 
 ## ⚡ Technologie i Narzędzia, z którymi pracuję
 
 ![Make](https://img.shields.io/badge/Make-white?style=for-the-badge&logo=make&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![ChatGPT/AI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
